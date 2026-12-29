@@ -1,8 +1,8 @@
 # ReshapedPDF
 
-[![tests](https://github.com/antonarnaudov/reshapedpdf-app/actions/workflows/test.yml/badge.svg)](https://github.com/antonarnaudov/reshapedpdf-app/actions/workflows/test.yml)
+[![tests](https://github.com/ArnaudovOpenSource/reshapedpdf-app/actions/workflows/test.yml/badge.svg)](https://github.com/ArnaudovOpenSource/reshapedpdf-app/actions/workflows/test.yml)
 [![licence: MIT](https://img.shields.io/badge/licence-MIT-1f7a4d)](LICENSE)
-[![downloads](https://img.shields.io/github/downloads/antonarnaudov/reshapedpdf-app/total?color=ff5c1f)](https://github.com/antonarnaudov/reshapedpdf-app/releases)
+[![downloads](https://img.shields.io/github/downloads/ArnaudovOpenSource/reshapedpdf-app/total?color=ff5c1f)](https://github.com/ArnaudovOpenSource/reshapedpdf-app/releases)
 
 **Every PDF is just material. Reshape it — edits that look like they were printed that way.**
 
@@ -24,7 +24,7 @@ selection handles, a light-table canvas, an ember that cools when you save).
 ## Install it
 
 Downloads for macOS, Windows and Linux are on the
-[releases page](https://github.com/antonarnaudov/reshapedpdf-app/releases/latest).
+[releases page](https://github.com/ArnaudovOpenSource/reshapedpdf-app/releases/latest).
 The app checks for a newer version once per launch and asks before downloading
 anything and again before restarting — nothing happens without a click, and
 "later" applies the update on your next ordinary quit. Help → Check for
